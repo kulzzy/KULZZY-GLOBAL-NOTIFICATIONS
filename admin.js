@@ -36,9 +36,14 @@ import {
    ===================================================== */
 
 const app = initializeApp(firebaseConfig);
+
+const appCheck = initializeAppCheck(app, {
+    provider: new ReCaptchaEnterpriseProvider("6Ld6hDMuAAAAAH_da6RIuE3ytKbzYrBxVTgA71_B"),
+    isTokenAutoRefreshEnabled: true
+});
+
 const auth = getAuth(app);
 const database = getDatabase(app);
-
 
 /* =====================================================
    2. HTML ELEMENTS
