@@ -9,6 +9,10 @@ import { firebaseConfig, ADMIN_UID } from "./firebase-config.js";
 import {
     initializeApp
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import {
+    initializeAppCheck,
+    ReCaptchaEnterpriseProvider
+} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app-check.js";
 
 import {
     getAuth,
